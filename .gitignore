@@ -1,0 +1,28 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Local lecture/reference files
+*.pdf
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Gradle / Spring Boot
+backend/.gradle/
+backend/build/
+backend/out/
+
+# Frontend dependencies / build output
+frontend/node_modules/
+frontend/dist/
+
+# Generated frontend bundle copied into Spring static resources
+backend/src/main/resources/static/assets/
+backend/src/main/resources/static/index.html
