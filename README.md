@@ -66,7 +66,6 @@ SpringPractice/
 │       ├── components/
 │       ├── router/
 │       └── views/
-├── SKALA_SpringBoot_Assignment_Spec.md
 └── README.md
 ```
 

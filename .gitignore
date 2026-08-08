@@ -8,6 +8,7 @@
 
 # Local lecture/reference files
 *.pdf
+SKALA_SpringBoot_Assignment_Spec.md
 
 # Environment files
 .env
