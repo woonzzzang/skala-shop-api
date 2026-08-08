@@ -70,9 +70,25 @@ SpringPractice/
 └── README.md
 ```
 
-## 실행 방법
+## 로컬 실행 방법
 
-### 1. 프론트엔드 빌드
+### 사전 준비
+
+- Java 17 이상
+- Node.js 18 이상
+- npm
+- Git
+
+### 1. 저장소 clone
+
+```bash
+git clone https://github.com/woonzzzang/skala-shop-api.git
+cd skala-shop-api
+```
+
+이 저장소는 프론트엔드 빌드 결과물(`frontend/dist`, `backend/src/main/resources/static/assets`)을 Git에 포함하지 않습니다. 따라서 처음 실행할 때는 프론트엔드를 먼저 빌드한 뒤, 결과물을 Spring Boot 정적 리소스 폴더로 복사해야 합니다.
+
+### 2. 프론트엔드 의존성 설치 및 빌드
 
 ```bash
 cd frontend
@@ -80,13 +96,13 @@ npm install
 npm run build
 ```
 
-### 2. 빌드 결과를 백엔드 정적 리소스로 복사
+### 3. 빌드 결과를 백엔드 정적 리소스로 복사
 
 ```bash
 cp -R dist/. ../backend/src/main/resources/static/
 ```
 
-### 3. 백엔드 실행
+### 4. 백엔드 실행
 
 ```bash
 cd ../backend
@@ -98,6 +114,15 @@ cd ../backend
 ```text
 http://localhost:8080
 ```
+
+정상 실행되면 터미널에 다음과 유사한 로그가 출력됩니다.
+
+```text
+Tomcat started on port 8080
+Started PointShopApplication
+```
+
+이미 8080 포트를 사용하는 프로세스가 있으면 `Port 8080 was already in use` 오류가 발생합니다. 이 경우 기존 서버를 종료한 뒤 다시 실행합니다.
 
 ## 테스트
 
