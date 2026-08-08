@@ -78,6 +78,7 @@ SpringPractice/
 - Node.js 18 이상
 - npm
 - Git
+- Gradle은 별도 설치하지 않아도 됩니다. `backend/gradlew` Gradle Wrapper로 실행합니다.
 
 ### 1. 저장소 clone
 
