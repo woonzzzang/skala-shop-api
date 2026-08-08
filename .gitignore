@@ -10,6 +10,10 @@
 *.pdf
 SKALA_SpringBoot_Assignment_Spec.md
 
+# Local submission archives/folders
+*.7z
+광주_3반_정다운_5일차실습과제/
+
 # Environment files
 .env
 .env.*
